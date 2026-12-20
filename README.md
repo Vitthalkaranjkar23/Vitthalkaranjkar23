@@ -31,9 +31,18 @@
 
 ## 🧑‍💻 About Me
 
-Final-year **B.Tech Computer Engineering** student at **COEP Technological University, Pune** (2023–2027, CGPA: **8.77**).
-I enjoy designing systems from the storage layer up — event-driven pipelines, caching strategies, and APIs that stay solid under load.
-Always focused on building practical, well-engineered software — from distributed backends to everyday web tools.
+<table>
+  <tr>
+    <td width="190" align="center" valign="middle">
+      <img src="./assets/profile-avatar.png" width="165" alt="Vitthal Karanjkar" />
+    </td>
+    <td valign="middle">
+      <p>Final-year <strong>B.Tech Computer Engineering</strong> student at <strong>COEP Technological University, Pune</strong> (2023–2027, CGPA: <strong>8.77</strong>).</p>
+      <p>I enjoy designing systems from the storage layer up — event-driven pipelines, caching strategies, and APIs that stay solid under load.</p>
+      <p>Always focused on building practical, well-engineered software — from distributed backends to everyday web tools.</p>
+    </td>
+  </tr>
+</table>
 
 <br />
 
